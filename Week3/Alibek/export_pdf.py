@@ -90,7 +90,7 @@ def notebook_html(path):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("source", nargs="?", type=Path,
-                        default=Path(__file__).with_name("Team19_Week3_Modelling.ipynb"))
+                        default=Path(__file__).resolve().parent.parent / "Team19_Week3_Modelling.ipynb")
     parser.add_argument("--output", type=Path)
     parser.add_argument("--chrome")
     args = parser.parse_args()
