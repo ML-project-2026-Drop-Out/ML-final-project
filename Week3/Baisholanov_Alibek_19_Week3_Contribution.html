@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Baisholanov Alibek — Week 3 Contribution</title>
+<style>
+@page { size: A4; margin: 16mm; }
+body { margin: 0; font-family: Arial, sans-serif; font-size: 10pt; line-height: 1.45; color: #202124; }
+h1 { font-size: 21pt; line-height: 1.15; margin: 6pt 0 5pt; }
+h2 { font-size: 12pt; margin: 15pt 0 5pt; break-after: avoid; }
+p { margin: 4pt 0 8pt; }
+ul { padding-left: 17pt; margin: 5pt 0 9pt; }
+li { margin-bottom: 5pt; }
+.eyebrow { color: #5b6470; font-size: 9pt; text-transform: uppercase; letter-spacing: 1pt; }
+.status { display: inline-block; padding: 4pt 7pt; background: #fff1cc; font-size: 9pt; margin: 8pt 0; }
+.details { border-top: 2pt solid #26384d; border-bottom: 1pt solid #d6dce2; padding: 9pt 0; margin: 8pt 0 13pt; }
+.details p { margin: 2pt 0; }
+.pending { background: #fff7df; border-left: 2pt solid #d0a133; padding: 6pt 8pt; }
+.page { break-before: page; }
+table { width: 100%; border-collapse: collapse; margin-top: 9pt; font-size: 10pt; }
+th, td { border-bottom: 1pt solid #d6dce2; padding: 10pt 4pt; text-align: left; vertical-align: bottom; }
+th { font-size: 9pt; color: #5b6470; }
+.note { color: #5b6470; font-size: 9pt; }
+</style>
+</head>
+<body>
+<div class="eyebrow">MSc Machine Learning · Project 19 · Team 19</div>
+<h1>Individual Contribution Form</h1>
+<p>Week 3 — Modelling, Tuning &amp; Interpretability</p>
+<div class="status">Draft — confirm the highlighted details before signing</div>
+<div class="details">
+<p><strong>Student:</strong> Baisholanov Alibek &nbsp; <strong>Student ID:</strong> 26MD0632</p>
+<p><strong>Project:</strong> Student Dropout and the First-Semester Learning Profile</p>
+<p><strong>Role:</strong> Modelling &amp; Deployment Lead</p>
+</div>
+
+<h2>Week 1 — Proposal and planning</h2>
+<p>The team proposal records my responsibility for modelling and deployment: comparing Logistic Regression and Random Forest, planning stratified cross-validation and hyperparameter tuning, and planning a Streamlit application. The proposal is a shared team deliverable.</p>
+<p class="pending"><strong>Personal proposal work to confirm:</strong> specify the sections, data checks or model/deployment planning that I personally prepared.</p>
+
+<h2>Week 2 — Feature-engineering notebook</h2>
+<p>I contributed to parts of the shared feature-engineering notebook code and prepared the local PDF deliverable.</p>
+<p class="pending"><strong>Code contribution to confirm:</strong> specify the steps or cells I personally implemented, tested or corrected.</p>
+
+<h2>Week 3 — Model tuning and handoff</h2>
+<ul>
+<li>Implemented the shared <strong>tune(...)</strong> helper using the Week 2 Pipeline, the same five-fold StratifiedKFold and seed 42. The selector remained fixed and model selection used Dropout-class average precision.</li>
+<li>Tuned <strong>Random Forest, Gradient Boosting and XGBoost</strong> with 50 RandomizedSearchCV candidates per model. Reported default pre-tuning CV, best parameters, post-tuning CV and search runtime.</li>
+<li>Demonstrated XGBoost early stopping on an inner stratified training/validation split, fitting preprocessing on inner training data only. Plotted both loss curves and used the estimated round count to define the tree-count search. Early stopping was disabled inside CV.</li>
+<li>Evaluated the tuned pipelines through the common helper, populated <strong>TUNING, RESULTS and FINAL_PIPES</strong>, and handed four model pipelines to the evaluation stage.</li>
+<li>Verified a complete notebook run and reviewed the final PDF layout for submission.</li>
+</ul>
+
+<div class="page"></div>
+<h2>Team contribution summary</h2>
+<p><strong>Kim Yuriy:</strong> Week 3 setup, shared Week 2 Pipeline reconstruction, scoring/evaluation helpers and Logistic Regression baseline.</p>
+<p><strong>Baisholanov Alibek:</strong> three model searches, XGBoost early stopping, tuning summary and model-results handoff.</p>
+<p><strong>Seidazym Aknur:</strong> unified comparison, model selection, confusion matrices, SHAP analysis, raw/ratio comparison, conclusions and team PDF.</p>
+
+<h2>Planned Week 4 contribution</h2>
+<p>Following the proposal, integrate the fitted Pipeline into a Streamlit application with individual inputs and batch CSV prediction, show class probabilities and a Dropout SHAP explanation, publish and test the app, and prepare the modelling/deployment parts of the report.</p>
+
+<h2>Team approval and signatures</h2>
+<p>Each team member reviews this contribution statement and signs below to confirm team approval.</p>
+<table>
+<thead><tr><th style="width:40%">Team member</th><th style="width:38%">Signature</th><th>Date</th></tr></thead>
+<tbody>
+<tr><td>Baisholanov Alibek</td><td>______________________</td><td>____________</td></tr>
+<tr><td>Kim Yuriy</td><td>______________________</td><td>____________</td></tr>
+<tr><td>Seidazym Aknur</td><td>______________________</td><td>____________</td></tr>
+</tbody>
+</table>
+<p class="note">After the highlighted contribution details are confirmed and all signatures are added, submit this PDF individually through the course platform.</p>
+</body>
+</html>
