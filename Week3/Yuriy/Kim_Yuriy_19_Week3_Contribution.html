@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kim Yuriy — Week 3 Contribution</title>
+<style>
+@page { size: A4; margin: 14mm 16mm; }
+body { margin: 0; font-family: Arial, sans-serif; font-size: 10pt; line-height: 1.42; color: #202124; }
+h1 { font-size: 19pt; line-height: 1.15; margin: 4pt 0 3pt; }
+h2 { font-size: 11.5pt; margin: 11pt 0 3pt; break-after: avoid; }
+p { margin: 3pt 0 6pt; }
+code { font-family: Consolas, Menlo, monospace; font-size: 0.92em; }
+.eyebrow { color: #5b6470; font-size: 8.5pt; text-transform: uppercase; letter-spacing: 1pt; }
+.details { border-top: 2pt solid #26384d; border-bottom: 1pt solid #d6dce2; padding: 6pt 0; margin: 6pt 0 8pt; }
+.details p { margin: 1pt 0; }
+table { width: 100%; border-collapse: collapse; margin-top: 5pt; font-size: 9pt; }
+th, td { border-bottom: 1pt solid #d6dce2; padding: 4pt 5pt; text-align: left; vertical-align: top; }
+th { font-size: 8.5pt; color: #5b6470; background: #f3f5f7; }
+table.sign td { padding: 11pt 4pt 5pt; vertical-align: bottom; }
+tr { break-inside: avoid; }
+</style>
+</head>
+<body>
+<div class="eyebrow">MSc Machine Learning · Project 19 · Team 19</div>
+<h1>Individual Contribution Form — Week 3</h1>
+<div class="details">
+<p><strong>Student:</strong> Kim Yuriy &nbsp; <strong>Student ID:</strong> 26MD0634 &nbsp; <strong>Role:</strong> Feature Engineer</p>
+<p><strong>Project:</strong> Student Dropout and the First-Semester Learning Profile</p>
+</div>
+
+<h2>Week 1 — Project proposal</h2>
+<p>As Feature Engineer, I was responsible for the feature-engineering and selection plan (Section 3). The plan covers
+the approved/enrolled and without-evaluations/enrolled ratios with a zero-enrolment flag, the variance and
+|r|&nbsp;&gt;&nbsp;0.90 audit, a comparison of SelectKBest with L1 SelectFromModel, and the choice of encoding and
+imputation without PCA.</p>
+
+<h2>Week 2 — Feature engineering and Pipeline</h2>
+<p>I implemented the feature-engineering notebook and the final sklearn Pipeline:</p>
+<ul>
+<li>leakage control: dropped the second-semester fields, <code>Debtor</code> and tuition, leaving 28 predictors;</li>
+<li>variance and correlation analysis, with each removal checked by its CV change;</li>
+<li>the <code>FirstSemesterFeatures</code> transformer, which builds the ratios and the zero-enrolment flag;</li>
+<li>a comparison of SelectKBest with L1 selection; L1 with C&nbsp;=&nbsp;0.1 keeps 43 of 96 features (CV Dropout AP 0.8224&nbsp;±&nbsp;0.0254);</li>
+<li>PCA, which lowered AP by 0.0382 and was rejected, and a t-SNE map;</li>
+<li>the Pipeline <code>features → ColumnTransformer → L1 selector → model</code>.</li>
+</ul>
+
+<h2>Week 3 — Modelling notebook</h2>
+<p>I rebuilt the Week 2 Pipeline in the Week 3 notebook and wrote the <code>make_pipeline()</code> helper that all four models
+share, checking that the Week 2 result is reproduced exactly. I also prepared the data split, label encoding, the
+<code>StratifiedKFold</code> object and the multi-metric scorer. The scorer covers Dropout AP, macro PR-AUC, ROC-AUC,
+accuracy, and per-class precision, recall and F1. In addition I wrote the evaluation helpers <code>evaluate()</code>,
+<code>results_table()</code> and <code>compare_arms()</code>. I implemented the Logistic Regression baseline (CV Dropout AP
+0.8224, test 0.8325) and the raw-vs-ratio comparison for it (ΔAP −0.0006&nbsp;±&nbsp;0.0018).</p>
+
+<h2>Team contribution summary</h2>
+<table>
+<thead><tr><th style="width:10%">Week</th><th style="width:30%">Kim Yuriy</th><th style="width:30%">Baisholanov Alibek</th><th>Seidazym Aknur</th></tr></thead>
+<tbody>
+<tr><td><strong>1</strong></td>
+<td>Feature-engineering and selection plan</td>
+<td>Modelling, tuning/CV and deployment plan</td>
+<td>Proposal assembly, literature review, formatting and references</td></tr>
+<tr><td><strong>2</strong></td>
+<td>Feature engineering, selection and Pipeline code</td>
+<td>Local PDF export of the notebook</td>
+<td>PDF conversion and quality check of the submission</td></tr>
+<tr><td><strong>3</strong></td>
+<td>Shared Pipeline, setup, evaluation helpers, LR baseline</td>
+<td>RF, GB and XGBoost tuning; XGBoost early stopping</td>
+<td>Unified table, model selection, confusion matrix, SHAP, conclusions, PDF</td></tr>
+</tbody>
+</table>
+
+<h2>Team approval and signatures</h2>
+<table class="sign">
+<thead><tr><th style="width:40%">Team member</th><th style="width:38%">Signature</th><th>Date</th></tr></thead>
+<tbody>
+<tr><td>Kim Yuriy (26MD0634)</td><td>______________________</td><td>____________</td></tr>
+<tr><td>Baisholanov Alibek (26MD0632)</td><td>______________________</td><td>____________</td></tr>
+<tr><td>Seidazym Aknur (26MD0372)</td><td>______________________</td><td>____________</td></tr>
+</tbody>
+</table>
+</body>
+</html>
