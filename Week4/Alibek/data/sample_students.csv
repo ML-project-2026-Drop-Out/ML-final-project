@@ -1,0 +1,5 @@
+student_id,Marital status,Application mode,Course,Previous qualification,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Displaced,Gender,Scholarship holder,Application order,Previous qualification (grade),Admission grade,Age at enrollment,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Unemployment rate,Inflation rate,GDP
+2253,1,39,9119,12,34,34,0,0,0,1,0,1,133.1,95.1,49,0,5,5,0,0.0,0,10.8,1.4,1.74
+2117,1,1,9500,1,38,38,9,9,1,0,0,5,141.0,142.3,18,0,8,8,8,12.82875,0,9.4,-0.8,-3.12
+3476,1,16,9003,1,1,37,4,9,1,0,1,1,147.0,140.7,20,13,18,19,18,15.052631578947368,0,15.5,2.8,-4.06
+837,1,51,9556,1,1,37,152,193,1,1,0,1,131.0,126.6,23,0,7,11,5,12.414285714285713,0,8.9,1.4,3.51
