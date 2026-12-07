@@ -1,0 +1,187 @@
+{
+  "source": "Week4/MSc_ML_Week4_Report_Presentation_Template_student.pdf",
+  "team": [
+    {
+      "name": "Baisholanov Alibek",
+      "student_id": "26MD0632",
+      "role": "Modelling and Deployment Lead"
+    },
+    {
+      "name": "Kim Yuriy",
+      "student_id": "26MD0634",
+      "role": "Feature Engineer"
+    },
+    {
+      "name": "Seidazym Aknur",
+      "student_id": "26MD0372",
+      "role": "Report Lead and Evaluation"
+    }
+  ],
+  "report": {
+    "file": "Team19_Week4_TechnicalReport.pdf",
+    "pages_excluding_references_appendices": [
+      8,
+      12
+    ],
+    "headings": [
+      "Abstract",
+      "Introduction",
+      "Data and Feature Engineering",
+      "Methodology",
+      "Results",
+      "Ablation Study",
+      "Model Interpretability",
+      "Error Analysis",
+      "Deployment",
+      "Discussion, Limitations & Future Work"
+    ],
+    "abstract_max_words": 200,
+    "introduction_min_related_papers": 3,
+    "min_references": 5,
+    "minimum_distinct_component_ablations": 2,
+    "shap_global_plots": 1,
+    "shap_local_waterfalls": 2,
+    "required_results": "All four models, all applicable metrics, CV mean and SD alongside test scores",
+    "mandatory_grade_cap_if_absent": [
+      "Ablation Study",
+      "Error Analysis"
+    ]
+  },
+  "deployment": {
+    "public": true,
+    "no_login": true,
+    "input": true,
+    "prediction": true,
+    "shap": true,
+    "different_device_and_network_test": true,
+    "backup": "Separately tested HTML or recorded video",
+    "url_submission": "course platform"
+  },
+  "presentation": {
+    "files": [
+      "Team19_Week4_Slides.pdf",
+      "Team19_Week4_Slides.pptx"
+    ],
+    "template": "Week4/TeamNumber_Week4_Slides_TEMPLATE.pptx",
+    "minutes": 8,
+    "qa_minutes": 5,
+    "all_members_speak": true,
+    "live_demo": true,
+    "evidence_appendices": [
+      "E1 pipeline",
+      "E2 feature-engineering decisions",
+      "E3 two feature-selection methods",
+      "E4 hyperparameter tuning",
+      "E5 unsuccessful experiments and changes",
+      "E6 member contributions",
+      "E7 actual AI-tool use",
+      "E8 result provenance and reproducibility",
+      "E9 references"
+    ],
+    "ai_use_note": "Describe actual assistance; do not retain the template assertion limiting AI to concept explanation and debugging if it is false, and do not sign on behalf of the team."
+  },
+  "deadlines": {
+    "report_and_url": "Day 28, 23:59",
+    "slides": "by Day 28",
+    "presentation": "Days 28–30",
+    "calendar_dates": "Not specified in supplied documents",
+    "week3_contribution_form": "Independent per-student submission by Day 21, not a newly required Week 4 form"
+  },
+  "methodology_cautions": [
+    "Distinguish 36 original predictors, 28 raw predictors after leakage exclusions, 24 raw predictors used by preprocessing, 96 encoded features in the ratio arm and 43 selected fitted features.",
+    "Only ratio_approved_1st survives the selected fitted pipeline; ratio_without_eval_1st is removed by the L1 selector.",
+    "The highest training-CV Dropout AP selects XGBoost; Logistic Regression has the higher held-out AP. Do not imply a test-based selection or a universal model ranking.",
+    "Feature and hyperparameter choices use non-nested training CV. Fold SD is descriptive, and a test bootstrap interval conditions on the fitted models and this split.",
+    "The public data source describes origin cohorts, but individual cohort identifiers and withdrawal dates are absent from the released CSV; no prospective timing or intervention claim is established.",
+    "A zero-enrolment flag often marks a course-specific record pattern and does not establish that a student attempted no study.",
+    "The Realinho 2022 descriptor counts 35 attributes; the audited current UCI CSV has 36 predictors plus Target. Use the audited current data dimensions."
+  ],
+  "week2_provenance": {
+    "raw_numeric_correlations": {
+      "cell": 25,
+      "execution_count": 11,
+      "result": "0 pairs exceed |r| > 0.90"
+    },
+    "encoded_correlations": {
+      "cell": 28,
+      "execution_count": 12,
+      "encoded_features": 99,
+      "pairs_exceeding_threshold": 5
+    },
+    "selection_comparison": {
+      "cell": 62,
+      "result": "96 full features AP .8244±.0253; MI k60 AP .8223±.0263; L1 C=.1, 43 features AP .8224±.0254"
+    },
+    "pca_experiment": {
+      "cell": 67,
+      "execution_count": 27,
+      "result": "16 PCs cover90%variance; CV AP .7842±.0339 vs noPCA .8224±.0254"
+    },
+    "all_cv_results": {
+      "cell": 75,
+      "execution_count": 30
+    },
+    "pipeline": {
+      "cell": 77,
+      "execution_count": 31,
+      "selected_features": 43
+    }
+  },
+  "references": [
+    {
+      "authors": "Realinho, V., Vieira Martins, M., Machado, J., and Baptista, L.",
+      "year": 2021,
+      "title": "Predict Students’ Dropout and Academic Success [Dataset]",
+      "venue": "UCI Machine Learning Repository",
+      "doi": "10.24432/C5MC89",
+      "url": "https://archive.ics.uci.edu/dataset/697"
+    },
+    {
+      "authors": "Realinho, V., Machado, J., Baptista, L., and Martins, M. V.",
+      "year": 2022,
+      "title": "Predicting Student Dropout and Academic Success",
+      "venue": "Data, 7(11), 146",
+      "doi": "10.3390/data7110146",
+      "url": "https://www.mdpi.com/2306-5729/7/11/146"
+    },
+    {
+      "authors": "Martins, M. V., Baptista, L., Machado, J., and Realinho, V.",
+      "year": 2023,
+      "title": "Multi-Class Phased Prediction of Academic Performance and Dropout in Higher Education",
+      "venue": "Applied Sciences, 13(8), 4702",
+      "doi": "10.3390/app13084702",
+      "url": "https://www.mdpi.com/2076-3417/13/8/4702"
+    },
+    {
+      "authors": "Delen, D.",
+      "year": 2010,
+      "title": "A comparative analysis of machine learning techniques for student retention management",
+      "venue": "Decision Support Systems, 49(4), 498–506",
+      "doi": "10.1016/j.dss.2010.06.003",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0167923610001041"
+    },
+    {
+      "authors": "Chen, T., and Guestrin, C.",
+      "year": 2016,
+      "title": "XGBoost: A Scalable Tree Boosting System",
+      "venue": "KDD 2016, 785–794",
+      "doi": "10.1145/2939672.2939785",
+      "url": "https://arxiv.org/abs/1603.02754"
+    },
+    {
+      "authors": "Lundberg, S. M., and Lee, S.-I.",
+      "year": 2017,
+      "title": "A Unified Approach to Interpreting Model Predictions",
+      "venue": "Advances in Neural Information Processing Systems, 30, 4765–4774",
+      "url": "https://proceedings.neurips.cc/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html"
+    },
+    {
+      "authors": "Kemper, L., Vorhoff, G., and Wigger, B. U.",
+      "year": 2020,
+      "title": "Predicting student dropout: A machine learning approach",
+      "venue": "European Journal of Higher Education, 10(1), 28–47",
+      "doi": "10.1080/21568235.2020.1718520",
+      "url": "https://publikationen.bibliothek.kit.edu/en/1000105746"
+    }
+  ]
+}

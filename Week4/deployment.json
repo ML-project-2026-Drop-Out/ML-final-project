@@ -1,0 +1,23 @@
+{
+  "public_url": "https://projectmlteam19.streamlit.app/",
+  "status": "public_app_verified",
+  "repository": "https://github.com/ML-project-2026-Drop-Out/ML-final-project",
+  "branch": "main",
+  "entrypoint": "Week4/Alibek/app.py",
+  "python": "3.13",
+  "anonymous_access_verified": true,
+  "different_device_and_network_verified": false,
+  "prediction_verified": true,
+  "shap_verified": true,
+  "batch_csv_verified": true,
+  "synthetic_csv_rows": 2,
+  "desktop_viewport": [
+    1440,
+    1000
+  ],
+  "mobile_viewport": [
+    393,
+    852
+  ],
+  "verified_on": "2026-12-07"
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "authors": "Realinho, V., Vieira Martins, M., Machado, J., and Baptista, L.",
+    "year": 2021,
+    "title": "Predict Students' Dropout and Academic Success",
+    "publication": "UCI Machine Learning Repository. Dataset",
+    "doi": "10.24432/C5MC89",
+    "url": "https://doi.org/10.24432/C5MC89"
+  },
+  {
+    "id": 2,
+    "authors": "Realinho, V., Machado, J., Baptista, L., and Martins, M. V.",
+    "year": 2022,
+    "title": "Predicting Student Dropout and Academic Success",
+    "publication": "Data, 7(11), 146",
+    "doi": "10.3390/data7110146",
+    "url": "https://doi.org/10.3390/data7110146"
+  },
+  {
+    "id": 3,
+    "authors": "Martins, M. V., Baptista, L., Machado, J., and Realinho, V.",
+    "year": 2023,
+    "title": "Multi-Class Phased Prediction of Academic Performance and Dropout in Higher Education",
+    "publication": "Applied Sciences, 13(8), 4702",
+    "doi": "10.3390/app13084702",
+    "url": "https://doi.org/10.3390/app13084702"
+  },
+  {
+    "id": 4,
+    "authors": "Delen, D.",
+    "year": 2010,
+    "title": "A comparative analysis of machine learning techniques for student retention management",
+    "publication": "Decision Support Systems, 49(4), 498–506",
+    "doi": "10.1016/j.dss.2010.06.003",
+    "url": "https://doi.org/10.1016/j.dss.2010.06.003"
+  },
+  {
+    "id": 5,
+    "authors": "Chen, T., and Guestrin, C.",
+    "year": 2016,
+    "title": "XGBoost: A Scalable Tree Boosting System",
+    "publication": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, 785–794",
+    "doi": "10.1145/2939672.2939785",
+    "url": "https://doi.org/10.1145/2939672.2939785"
+  },
+  {
+    "id": 6,
+    "authors": "Lundberg, S. M., and Lee, S.-I.",
+    "year": 2017,
+    "title": "A Unified Approach to Interpreting Model Predictions",
+    "publication": "Advances in Neural Information Processing Systems, 30, 4765–4774",
+    "doi": null,
+    "url": "https://proceedings.neurips.cc/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html"
+  },
+  {
+    "id": 7,
+    "authors": "Streamlit",
+    "year": 2026,
+    "title": "Streamlit Community Cloud: Deploy your app; Share your app",
+    "publication": "Technical documentation, accessed 7 December 2026",
+    "doi": null,
+    "url": "https://docs.streamlit.io/deploy/streamlit-community-cloud"
+  }
+]

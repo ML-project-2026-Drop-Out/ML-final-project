@@ -1,0 +1,47 @@
+TEAM 19 — WEEK 4 SUBMISSION
+
+Submit through the course platform:
+1. Team19_Week4_TechnicalReport.pdf
+2. https://projectmlteam19.streamlit.app/
+3. Team19_Week4_Slides.pdf and Team19_Week4_Slides.pptx
+
+Use the supplied presentation template. Evidence slides E1–E9 remain in the submitted deck, but are not part of the timed talk.
+
+Presentation: 8 minutes, followed by 5 minutes of Q&A.
+Planned speaking roles:
+Kim Yuriy — slides 3–5, approximately 2 min 30 s.
+Seidazym Aknur — slides 6–8 and 10, approximately 2 min 30 s.
+Baisholanov Alibek — slides 9 and 11, approximately 2 min 30 s.
+Allow 30 seconds for transitions. Detailed notes are in presentation/speaker_notes.md.
+
+Live demonstration:
+Open https://projectmlteam19.streamlit.app/ without signing in.
+Select “Low first-semester progress” (record 2253), then Predict outcome.
+Show the class probabilities and explain the Dropout SHAP waterfall.
+If time permits, show record 2117: the model predicts Graduate, but the recorded outcome is Dropout.
+Keep Alibek/demo_backup.html on the presentation computer. This tested offline backup shows four saved examples; it does not calculate new predictions.
+
+Checks completed on 7 December 2026:
+13 application/inference tests passed.
+Anonymous public-app checks passed at desktop 1440×1000 and mobile viewport 393×852.
+Manual prediction, SHAP, two synthetic CSV rows and prediction download passed.
+The offline backup was tested with the browser disconnected from the network.
+The evidence notebook has 15 executed code cells with no errors.
+
+Before submission:
+Test the public app on a different physical device and a different network, for example a phone with Wi-Fi disabled. This has not yet been confirmed.
+All three members should review the results, read their speaking notes and rehearse the complete talk within eight minutes. A rehearsal has not been recorded.
+Check that the public app remains available on the presentation day.
+
+The main guide sets report and URL submission to Day 28, 23:59, slides by Day 28, and presentations on Days 28–30. The supplied documents do not specify a calendar date or name the course platform.
+The signed individual contribution form belongs to Week 3 and is submitted separately by each student; the Week 4 instructions do not request a new one.
+
+Reproduction:
+Install the app environment from Alibek/requirements.txt and document tools from build-requirements.txt.
+Run python Week4/analysis/generate_evidence.py to regenerate the fixed-split model evaluations and figures.
+Run python Week4/build_submission.py to rebuild the report, slides and archive. PDF slide export uses Keynote on macOS; other systems can export the PPTX with PowerPoint or LibreOffice.
+Run python Week4/build_submission.py --refresh-evidence to also regenerate and execute the evidence notebook.
+Run python Week4/build_submission.py --bundle-only to repack the existing exported files.
+Model metadata, package versions, seeds and source hashes are recorded in Alibek/artifacts/metadata.json and analysis/results.json.
+
+Code and notebooks: https://github.com/ML-project-2026-Drop-Out/ML-final-project
