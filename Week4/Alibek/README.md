@@ -2,6 +2,8 @@
 
 Streamlit application for Team 19's student-outcome project. It uses the fitted Week 3 XGBoost Pipeline to predict Dropout, Enrolled and Graduate from first-semester data, with a SHAP explanation for the Dropout score.
 
+Live application: [projectmlteam19.streamlit.app](https://projectmlteam19.streamlit.app/).
+
 ## Run locally
 
 Use Python 3.13. From the repository root:
@@ -34,7 +36,7 @@ The repository is `ML-project-2026-Drop-Out/ML-final-project`. `alibekbtu` has r
 
 `requirements.txt` beside the entrypoint provides the dependencies, including the CPU-only XGBoost package on Linux. The application reads its artifacts relative to its own file, so it also runs when Community Cloud uses the repository root as its working directory. No API keys are required.
 
-Deployment has not occurred merely by pushing these files. Record the actual public URL only after Community Cloud reports a successful deployment.
+The linked deployment uses `main` and entrypoint `Week4/Alibek/app.py`. New commits update this application automatically.
 
 ## Model and reproducibility
 

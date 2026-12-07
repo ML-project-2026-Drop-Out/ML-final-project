@@ -112,7 +112,6 @@ def waterfall(explanation):
     with chart_lock():
         shap.plots.waterfall(explanation, max_display=10, show=False)
         figure = plt.gcf()
-        figure.set_size_inches(10, 6)
         st.pyplot(figure)
         plt.close(figure)
 
