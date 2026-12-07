@@ -24,7 +24,7 @@ from prediction import FEATURE_LABELS, PREDICTION_COLUMNS, explain_student, load
 
 
 APP_DIR = Path(__file__).resolve().parent
-REPOSITORY = "https://github.com/kim0111/ML-final-project"
+REPOSITORY = "https://github.com/ML-project-2026-Drop-Out/ML-final-project"
 MAX_ROWS = 1000
 GROUPS = {
     "First-semester progress": [
